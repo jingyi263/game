@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>收纳三消原型</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-mark">✦</span>
+        <div>
+          <h1>小物收纳局</h1>
+          <p>点击未被遮挡的小物件，收进底部格子。</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span>关卡</span>
+          <strong id="levelText">1</strong>
+        </div>
+        <div class="stat">
+          <span>分数</span>
+          <strong id="scoreText">0</strong>
+        </div>
+        <div class="tools" aria-label="道具">
+          <button id="undoButton" class="tool-button" type="button" title="撤回一步">↶</button>
+          <button id="shuffleButton" class="tool-button" type="button" title="洗牌">⇄</button>
+        </div>
+        <button id="restartButton" class="icon-button" type="button" title="重新开始">↻</button>
+      </div>
+    </header>
+
+    <section class="board-wrap" aria-label="游戏区域">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="tray-panel" aria-label="底部收纳栏">
+      <div id="tray" class="tray"></div>
+    </section>
+  </main>
+
+  <div id="popup" class="popup hidden" role="dialog" aria-modal="true">
+    <div class="popup-box">
+      <h2 id="popupTitle">胜利</h2>
+      <p id="popupMessage">所有小物件都收纳好了。</p>
+      <button id="popupRestartButton" class="primary-button" type="button">重新开始</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
